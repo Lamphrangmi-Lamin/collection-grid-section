@@ -25,12 +25,17 @@
   </head>
   <body class="bg-gradient-to-br from-[#F9FAFB] to-[#D2D6DB]">
     <!-- Add your site or application content here -->
-    <section class="bg-white m-4 px-3 py-12">
+    <section class="bg-white m-4 px-3 py-12
+    md:py-[172px]">
       <h1 class="col-span-4 text-neutral-900 text-3xl font-semibold mb-8">Our Collections</h1>
 
-      <div class="grid gap-y-7 h-screen grid-rows-[2fr_1fr_1fr]">
+      <!-- GRID CONTAINER -->
+      <div class="grid gap-y-7 h-screen grid-rows-[2fr_1fr_1fr]
+      md:grid-cols-2 md:grid-rows-2 md:gap-x-7 md:">
         <!-- Cards -->
-        <div class="rounded-lg bg-[url(https://vaqybtnqyonvlwtskzmv.supabase.co/storage/v1/object/public/e-commerce-track-images/collections/cozy-comfort.jpg)] bg-cover bg-right-top">
+        <div class="rounded-lg bg-[url(https://vaqybtnqyonvlwtskzmv.supabase.co/storage/v1/object/public/e-commerce-track-images/collections/cozy-comfort.jpg)] bg-cover bg-right-top
+        md:row-span-2
+        md:bg-right">
           <div class="relative rounded-lg h-full bg-black/30 px-4 pb-4">
             <div class="absolute bottom-4 left-4 right-4">
               <h3 class="text-white text-sm">Cozy Comfort</h3>
